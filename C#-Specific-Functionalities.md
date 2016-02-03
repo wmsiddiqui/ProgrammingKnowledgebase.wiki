@@ -1,1 +1,1 @@
-[LINQ/Foreach versus For loops](http://programmers.stackexchange.com/questions/178218/for-vs-foreach-vs-linq)
+[LINQ/Foreach versus For loops](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/LINQ-Foreach-VS.-For)
