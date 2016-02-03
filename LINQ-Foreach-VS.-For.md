@@ -281,3 +281,5 @@ As for LINQ, you may want to **learn functional programming** (FP) - not C# FP s
 FP is known being much superior when it comes to manipulating lists (_list_ as a generic term, unrelated to `List<T>`). Given this fact, the ability to express C# code in a more functional way when it comes to lists is rather a good thing.
 
 If you're not convinced, compare the readability of code written in both functional and non-functional ways in my [previous answer](http://programmers.stackexchange.com/a/158721/6605) on the subject.
+
+- Posted by [MainMa](http://programmers.stackexchange.com/users/6605/mainma) on StackExchange on December 4, 2012
