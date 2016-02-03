@@ -1,4 +1,4 @@
-## [`for` `vs.` `foreach`](http://programmers.stackexchange.com/questions/178218/for-vs-foreach-vs-linq)
+## [`for vs. foreach`](http://programmers.stackexchange.com/questions/178218/for-vs-foreach-vs-linq)
 
 There is a common confusion that those two constructs are very similar and that both are interchangeable like this:
 
