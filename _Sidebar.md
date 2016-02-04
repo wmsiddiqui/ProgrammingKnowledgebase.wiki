@@ -3,6 +3,7 @@
 
 ##[Understanding C#](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/C%23-Specific-Articles)
 * [LINQ vs for](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/LINQ-Foreach-VS.-For)
+* [Socket Programming](http://csharp.net-informations.com/communications/csharp-socket-programming.htm)
 
 ##[Books](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Books)
 * [Top 10 Career-Changing Programming Books](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Books#top-10-career-changing-programming-books)
