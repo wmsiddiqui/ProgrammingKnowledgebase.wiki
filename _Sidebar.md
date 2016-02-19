@@ -11,4 +11,6 @@
 
 ##[Design Patterns](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Design-Patterns)
 
+##[ORMs](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/ORMs)
+
 ##[Books](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Books)
