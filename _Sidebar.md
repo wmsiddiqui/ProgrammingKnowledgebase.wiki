@@ -10,5 +10,3 @@
 ##[Understanding Python](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Understanding-Python)
 
 ##[Books](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Books)
-* [Top 10 Career-Changing Programming Books](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Books#top-10-career-changing-programming-books)
-* [Free C# Books By Jason Roberts](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Books#free-c-books-by-jason-roberts)
