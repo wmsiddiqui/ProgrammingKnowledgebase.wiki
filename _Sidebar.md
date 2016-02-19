@@ -13,4 +13,6 @@
 
 ##[ORMs](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/ORMs)
 
+##[Regular Expressions (Regex)](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Regular-Expressions)
+
 ##[Books](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Books)
