@@ -9,6 +9,6 @@
 
 ##[Understanding Python](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Understanding-Python)
 
-##[Books](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Books)
+##[Design Patterns](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Design-Patterns)
 
-#[Design Patterns](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Design-Patterns)
+##[Books](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Books)
