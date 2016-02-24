@@ -2,10 +2,6 @@
 ##[ASP.NET](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/ASP.NET-MVC)
 
 ##[Understanding C#](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Understanding-C%23)
-* [LINQ](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/C%23-Specific-Articles#linq)
-* [Socket Programming](http://csharp.net-informations.com/communications/csharp-socket-programming.htm)
-* [Yield](http://www.dotnetperls.com/yield)
-* [Threading](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Understanding-C%23#threading)
 
 ##[Understanding Python](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Understanding-Python)
 
