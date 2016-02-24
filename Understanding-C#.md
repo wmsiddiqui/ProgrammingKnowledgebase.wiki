@@ -11,3 +11,6 @@
 [Threading in C#](http://www.albahari.com/threading/)
 
 [Thread Synchronization in C# and VB.NET](https://msdn.microsoft.com/en-us/library/ms173179.aspx)
+
+##Data Binding
+[Databinding in WPF and Silverlight](http://blog.scottlogic.com/2012/04/20/everything-you-wanted-to-know-about-databinding-in-wpf-silverlight-and-wp7-part-two.html)
