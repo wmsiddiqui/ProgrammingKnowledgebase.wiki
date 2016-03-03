@@ -14,3 +14,9 @@
 
 ##Data Binding
 [Databinding in WPF and Silverlight](http://blog.scottlogic.com/2012/04/20/everything-you-wanted-to-know-about-databinding-in-wpf-silverlight-and-wp7-part-two.html)
+
+##Source Code
+[Reference Source, Source for framework classes](http://referencesource.microsoft.com/)
+
+##Tools
+[Ref12](https://visualstudiogallery.msdn.microsoft.com/f89b27c5-7d7b-4059-adde-7ccc709fa86e) - Allows you to see source code instead of meta-data. 
