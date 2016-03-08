@@ -17,4 +17,6 @@
 
 ##[Security](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Security)
 
+##[Misc. Videos](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Misc-Videos)
+
 ##[Books](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Books)
