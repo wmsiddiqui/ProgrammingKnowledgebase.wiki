@@ -15,6 +15,9 @@
 ##Data Binding
 [Databinding in WPF and Silverlight](http://blog.scottlogic.com/2012/04/20/everything-you-wanted-to-know-about-databinding-in-wpf-silverlight-and-wp7-part-two.html)
 
+##Comparer
+[OrderBy with Custom Comparer](http://www.java2s.com/Code/CSharp/LINQ/OrderBywithcustomizedComparer.htm)
+
 ##Source Code
 [Reference Source, Source for framework classes](http://referencesource.microsoft.com/)
 
