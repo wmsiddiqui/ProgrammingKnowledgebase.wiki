@@ -1,14 +1,9 @@
 #[Home](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki)
-##[ASP.NET](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/ASP.NET-MVC)
-
-##[Understanding C#](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Understanding-C%23)
-
-##[Understanding Python](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Understanding-Python)
-
-##[Design Patterns](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Design-Patterns)
-
-##[ORMs](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/ORMs)
-
+##[ASP.NET](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/ASP.NET-MVC)  
+##[Understanding C#](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Understanding-C%23)  
+##[Understanding Python](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Understanding-Python)  
+##[Design Patterns](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Design-Patterns)  
+##[ORMs](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/ORMs)  
 ##[Regular Expressions](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Regular-Expressions)
 
 ##[Git Tutorials](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Git-Tutorials)
