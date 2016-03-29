@@ -12,6 +12,10 @@
 
 [Thread Synchronization in C# and VB.NET](https://msdn.microsoft.com/en-us/library/ms173179.aspx)
 
+##Dispose and Finalize
+[Finalize vs Dispose](http://stackoverflow.com/questions/732864/finalize-vs-dispose)
+[Implimenting Finalize and Dispose for Unmanaged Resources](https://msdn.microsoft.com/en-us/library/b1yfkh5e(v=vs.100).aspx)
+
 ##Data Binding
 [Databinding in WPF and Silverlight](http://blog.scottlogic.com/2012/04/20/everything-you-wanted-to-know-about-databinding-in-wpf-silverlight-and-wp7-part-two.html)
 
