@@ -5,7 +5,7 @@
 ##[Design Patterns](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Design-Patterns)  
 ##[ORMs](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/ORMs)  
 ##[Regular Expressions](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Regular-Expressions)
-
+##[OSS](https://github.com/open-source-society/computer-science#curriculum)
 ##[Git Tutorials](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Git-Tutorials)
 
 ##[Unit Testing](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Unit-Testing)
