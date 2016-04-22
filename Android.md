@@ -1,0 +1,1 @@
+[Close screen without lock](http://stackoverflow.com/questions/9538331/android-turn-off-display-without-triggering-sleep-lock-screen-turn-on-with-t)
