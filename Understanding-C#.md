@@ -22,6 +22,12 @@
 ##Comparer
 [OrderBy with Custom Comparer](http://www.java2s.com/Code/CSharp/LINQ/OrderBywithcustomizedComparer.htm)
 
+##MVC
+###MVVM
+[Explanation of Command Pattern](http://stackoverflow.com/questions/1468791/wpf-icommand-mvvm-implementation)
+[Simple MVVM Pattern](http://www.markwithall.com/programming/2013/03/01/worlds-simplest-csharp-wpf-mvvm-example.html)
+###Data Binding
+[Databinding in WPF and Silverlight](http://blog.scottlogic.com/2012/04/20/everything-you-wanted-to-know-about-databinding-in-wpf-silverlight-and-wp7-part-two.html)
 ##Source Code
 [Reference Source, Source for framework classes](http://referencesource.microsoft.com/)
 
