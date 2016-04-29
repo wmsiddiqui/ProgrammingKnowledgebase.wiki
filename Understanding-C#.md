@@ -28,6 +28,8 @@
 [Simple MVVM Pattern](http://www.markwithall.com/programming/2013/03/01/worlds-simplest-csharp-wpf-mvvm-example.html)
 ###Data Binding
 [Databinding in WPF and Silverlight](http://blog.scottlogic.com/2012/04/20/everything-you-wanted-to-know-about-databinding-in-wpf-silverlight-and-wp7-part-two.html)
+[Binding to a command](http://stackoverflow.com/questions/12422945/how-to-bind-wpf-button-to-a-command-in-viewmodelbase)
+
 ##Source Code
 [Reference Source, Source for framework classes](http://referencesource.microsoft.com/)
 
