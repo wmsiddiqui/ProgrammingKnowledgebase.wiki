@@ -1,5 +1,5 @@
 #[Home](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki)
-##[Algorithms]
+##[Algorithms](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Algorithms)
 ##[ASP.NET](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/ASP.NET-MVC)  
 ##[Understanding C#](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Understanding-C%23)  
 ##[Understanding Python](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Understanding-Python)  
