@@ -2,6 +2,7 @@
 ##[Algorithms](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Algorithms)
 ##[CS Resources](https://docs.google.com/spreadsheets/d/1BD8BJJUNaX63m2QmySWMGDp71nx4W4MyyiIBlfMoN3Q/htmlview?sle=true#gid=0)
 ##[Architecture](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Architecture)
+##[CS50](https://cs50.harvard.edu/)
 ##[ASP.NET](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/ASP.NET-MVC)  
 ##[Understanding C#](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Understanding-C%23)  
 ##[Understanding Python](https://github.com/wmsiddiqui/ProgrammingKnowledgebase/wiki/Understanding-Python)  
